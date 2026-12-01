@@ -313,7 +313,7 @@ const SHOP={
   testLinks:{
     pouch:''   // 例：https://buy.stripe.com/test_xxxxxxxx
   },
-  prices:{pouch:{ja:1480,en:10}}
+  prices:{pouch:{ja:2480,en:16}}
 };
 const TEST=new URLSearchParams(location.search).get('shop')==='test'&&!!SHOP.testLinks.pouch;
 if(TEST){SHOP.open=true;SHOP.links=SHOP.testLinks;}
