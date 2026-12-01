@@ -237,7 +237,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
         <a class="go" id="buy" href="#signup"><span data-ja>購入する</span><span data-en>Buy now</span></a>
       </div>
       <p class="ship" id="ship-closed"><span data-ja>発売日と発送できる国は、発売時にお知らせします。</span><span data-en>Launch date and shipping countries will be announced at launch.</span></p>
-      <p class="ship" id="ship-open" hidden><span data-ja>数量・お届け先・送料は、次の購入画面で選べます。お支払いはStripeの安全な決済画面で行います。</span><span data-en>Choose quantity and delivery address on the next screen. Shipping is shown before you pay. Payment is handled securely by Stripe.</span></p>
+      <p class="ship" id="ship-open" hidden><span data-ja>送料は全国一律300円（ポスト投函・3〜7営業日でお届け）。数量とお届け先は次の購入画面で選べます。お支払いはStripeの安全な決済画面で行います。</span><span data-en>Currently ships within Japan only (flat ¥300, delivered in 3–7 business days). Payment is handled securely by Stripe.</span></p>
       <p class="ship" id="legal" hidden><a href="tokushoho.html"><span data-ja>特定商取引法に基づく表記</span><span data-en>Legal notice (Japan)</span></a></p>
     </div>
   </section>
@@ -307,7 +307,7 @@ document.getElementById('form').addEventListener('submit',async e=>{
 const SHOP={
   open:false,
   links:{
-    pouch:''   // 本番：https://buy.stripe.com/xxxxxxxx
+    pouch:'https://buy.stripe.com/5kQeVc0ZkbUp2FfbFoffy00'   // 本番
   },
   // テスト用（URLの末尾に ?shop=test を付けたときだけ使う。お金は動かない）
   testLinks:{
